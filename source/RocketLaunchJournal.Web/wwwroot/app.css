@@ -1,3 +1,9 @@
+:root {
+    --header-height: 74px;
+    --inline-form-control-grid-a: 1fr;
+    --inline-form-control-grid-b: 3fr;
+}
+
 html, body {
     font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 }
@@ -233,4 +239,16 @@ app {
 
 .hover:hover {
     background-color: lightgrey;
+}
+
+.sticky-undernav {
+    top: var(--header-height);
+    z-index: 9;
+}
+
+/* inline form-control grid*/
+.inline-form-control-grid {
+    display: grid;
+    grid-template-columns: var(--inline-form-control-grid-a) var(--inline-form-control-grid-b);
+    align-items: center;
 }

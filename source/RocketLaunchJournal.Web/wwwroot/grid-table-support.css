@@ -1,0 +1,110 @@
+﻿/* container based css **********************************************************/
+@container (min-width: 576px) {
+    .cb-text-sm-start {
+        text-align: start;
+    }
+
+    .cb-text-sm-end {
+        text-align: end;
+    }
+
+    .cb-text-sm-center {
+        text-align: center;
+    }
+
+    .cb-d-sm-none {
+        display: none !important;
+    }
+
+    .cb-d-sm-block {
+        display: block !important;
+    }
+}
+
+@container (min-width: 768px) {
+    .cb-text-md-start {
+        text-align: start;
+    }
+
+    .cb-text-md-end {
+        text-align: end;
+    }
+
+    .cb-text-md-center {
+        text-align: center;
+    }
+
+    .cb-d-md-none {
+        display: none !important;
+    }
+
+    .cb-d-md-block {
+        display: block !important;
+    }
+}
+
+@container (min-width: 992px) {
+    .cb-text-lg-start {
+        text-align: start;
+    }
+
+    .cb-text-lg-end {
+        text-align: end;
+    }
+
+    .cb-text-lg-center {
+        text-align: center;
+    }
+
+    .cb-d-lg-none {
+        display: none !important;
+    }
+
+    .cb-d-lg-block {
+        display: block !important;
+    }
+}
+
+@container (min-width: 1200px) {
+    .cb-text-xl-start {
+        text-align: start;
+    }
+
+    .cb-text-xl-end {
+        text-align: end;
+    }
+
+    .cb-text-xl-center {
+        text-align: center;
+    }
+
+    .cb-d-xl-none {
+        display: none !important;
+    }
+
+    .cb-d-xl-block {
+        display: block !important;
+    }
+}
+
+@container (min-width: 1400px) {
+    .cb-text-xxl-start {
+        text-align: start;
+    }
+
+    .cb-text-xxl-end {
+        text-align: end;
+    }
+
+    .cb-text-xxl-center {
+        text-align: center;
+    }
+
+    .cb-d-xxl-none {
+        display: none !important;
+    }
+
+    .cb-d-xxl-block {
+        display: block !important;
+    }
+}

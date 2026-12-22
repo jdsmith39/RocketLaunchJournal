@@ -1,0 +1,45 @@
+@if (ShowDrawer)
+{
+    <div class="drawer"> 
+        <div class="@DrawerButtonClass align-self-center me-2">
+            <button type="button" class="btn btn-sm @(IsSortOrFilter ? "btn-info" : "btn-outline-info")" @onclick="ShowHideCollapsed">
+                <i class="fas fa-fw @(Collapsed ? "fa-chevron-right" : "fa-chevron-down")"></i>
+            </button>
+        </div>
+        <div class="flex-grow-1">
+            @ChildContent
+        </div>
+    </div>
+}
+else
+{
+  @ChildContent
+}
+@code {
+
+  [Parameter]
+  public RenderFragment? ChildContent { get; set; }
+
+  [Parameter]
+  public bool ShowDrawer { get; set; }
+
+  [Parameter]
+  public string? DrawerButtonClass { get; set; }
+
+  [Parameter]
+  public bool Collapsed { get; set; }
+
+  [Parameter]
+  public EventCallback<bool> CollapsedChanged { get; set; }
+
+  [Parameter]
+  public bool IsSortOrFilter { get; set; }
+
+  private async Task ShowHideCollapsed()
+  {
+    Collapsed = !Collapsed;
+    if (CollapsedChanged.HasDelegate)
+      await CollapsedChanged.InvokeAsync(Collapsed);
+  }
+
+}

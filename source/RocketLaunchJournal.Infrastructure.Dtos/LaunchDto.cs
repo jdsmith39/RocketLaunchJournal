@@ -9,7 +9,7 @@ namespace RocketLaunchJournal.Infrastructure.Dtos
         public bool IsActive { get; set; }
         public bool IsUpdated { get; set; }
 
-        public bool ShowDetails { get; set; }
+    public bool RowCollapsed { get; set; } = true;
 
         public string? Name { get; set; }
         public int UserId { get; set; }

@@ -1,0 +1,17 @@
+﻿@Value?.ToString(Format) @GetUnit
+
+@code {
+  [Parameter]
+  public System.Reflection.PropertyInfo DtoProperty { get; set; } = default!;
+
+  [Parameter]
+  public Decimal? Value { get; set; } = default!;
+
+  [Parameter]
+  public string? Unit { get; set; }
+
+  [Parameter, EditorRequired]
+  public string Format { get; set; }
+  
+  private string GetUnit { get { return Value == null || string.IsNullOrEmpty(Unit) ? "" : Unit; } }
+}

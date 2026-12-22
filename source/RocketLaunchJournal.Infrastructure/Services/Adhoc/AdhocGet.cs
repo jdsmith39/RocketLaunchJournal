@@ -124,7 +124,10 @@ public class AdhocGet : BaseService
     if (!isOpen)
       await cmd.Connection.CloseAsync();
 
-    report.Data = dataSet.Tables[0].ToList().ToList();
+    report.Data = dataSet.Tables[0].AsEnumerable().Select(row =>
+        row.Table.Columns.Cast<DataColumn>()
+        .ToDictionary(col => col.ColumnName, col => row.IsNull(col) ? null : row[col]))
+    .ToList();
 
     return report;
   }

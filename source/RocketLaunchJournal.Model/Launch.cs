@@ -36,11 +36,11 @@ public class LaunchBase
   [Precision(18, 6)]
   public decimal? BurnTime { get; set; }
 
-  [Display(Name = "Peak Acceleration", ShortName = "PAcc")]
+  [Display(Name = "Peak Accel.", ShortName = "PAcc")]
   [Precision(18, 6)]
   public decimal? PeakAcceleration { get; set; }
 
-  [Display(Name = "Average Acceleration", ShortName = "AAcc")]
+  [Display(Name = "Average Accel.", ShortName = "AAcc")]
   [Precision(18, 6)]
   public decimal? AverageAcceleration { get; set; }
 
